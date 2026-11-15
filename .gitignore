@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
+*.json
+*.txt
+*.xlsx
+*.xls
+*.csv
+*.zip
+!requirements.txt

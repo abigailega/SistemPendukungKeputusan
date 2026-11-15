@@ -1,0 +1,28 @@
+# Daftar pustaka Python yang dibutuhkan untuk menjalankan app.py. 
+# Membuat tampilan website: halaman, tombol, tabel, filter, dan unggah file.
+streamlit==1.66.1
+ 
+# Mengolah data berbentuk tabel, misalnya membaca file, mengelompokkan data
+# per produk dan bulan, serta menggabungkan data beberapa toko.
+pandas==2.2.2
+ 
+# Perhitungan angka, seperti rata-rata, akar kuadrat, logaritma, dan persentil.
+numpy==2.0.2
+ 
+# Pustaka perhitungan ilmiah yang dibutuhkan oleh scikit-learn.
+scipy==1.16.3
+ 
+# Menyediakan model Isolation Forest untuk deteksi anomali. Versinya dibuat
+# tetap karena cara pembentukan pohon acak dapat berbeda antarversi, sehingga
+# skor anomali juga dapat berbeda.
+scikit-learn==1.6.1
+ 
+# Membuat grafik interaktif pada dashboard.
+plotly==6.9.0
+ 
+# Membaca file Excel (.xlsx), termasuk data penjualan Shopee, dan membuat file
+# Dataset_Final.xlsx yang dapat diunduh.
+openpyxl==3.1.5
+ 
+# Membaca file Excel format lama (.xls).
+xlrd==2.0.2
